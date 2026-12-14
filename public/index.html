@@ -17,8 +17,11 @@
   </header>
   <main class="container">
     <section class="panel import-panel">
-      <div><h2>Household billing dataset</h2><p>Import your own bills</p></div>
-      <div class="import-controls">
+      <div><h2>Household billing dataset</h2><p>Import your own bills</p>
+        <p class="import-note"><b>CSV format:</b> one row per bill, with a header row and these columns:
+          <code>period_start</code> and <code>period_end</code> (dates as YYYY-MM-DD), <code>billing_days</code> (number of days), <code>current_charges</code> 
+          (dollars, such as $237.74) and <code>electricity_kwh</code> (kWh used). Optional: <code>due_date</code>. Example: <code>2026-09-15,2026-10-13,29,$237.74,691</code>. Use at least 3 bills; 12 or more gives the best results. Leave out your name, address and account number.</p></div>
+      <div class="import-contro0ls">
         <input id="csvFile" type="file" accept=".csv,text/csv">
         <button id="importButton">Import CSV</button>
         <button id="sampleButton">Load my project data</button>
@@ -26,6 +29,7 @@
         <button id="refreshButton" class="secondary">Reanalyze data</button>
         <button id="clearButton" class="danger">Clear bills</button>
       </div>
+      
       <p id="message" class="message" role="status"></p>
       <span id="recordCount" hidden></span>
     </section>
