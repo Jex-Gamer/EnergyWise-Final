@@ -389,3 +389,4 @@ h2.step span { display: inline-flex; align-items: center; justify-content: cente
 .quick-row{display:grid;grid-template-columns:24px 1fr 60px 90px auto;gap:8px;align-items:center}
 .quick-row input[type=number]{width:100%;padding:4px 6px}.profile-file{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
 @media(max-width:600px){.quick-row{grid-template-columns:24px 1fr 56px 80px}.quick-row small{display:none}}
+.import-note{font-size:.85rem;color:#4a5a63;max-width:60ch;margin:6px 0 0}.import-note code{background:#eef4f6;padding:1px 4px;border-radius:4px}
